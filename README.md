@@ -1,0 +1,2 @@
+# estudos_algoritimo_programacao_2
+vaerdadeiro
